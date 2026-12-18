@@ -32,7 +32,7 @@ jobs:
           git config user.email dyoshikawa1993@gmail.com
 
       - name: Setup mise
-        uses: jdx/mise-action@1648a7812b9aeae629881980618f079932869151 # v4.0.1
+        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
           experimental: true
 
@@ -46,7 +46,7 @@ jobs:
           comment-body: ${{ github.event.comment.body }}
 
       - name: Run OpenCode to handle issue
-        uses: anomalyco/opencode/github@9f201d637034ff0a4c1e518481c76ba1a4f0eeb6 # v1.4.7
+        uses: anomalyco/opencode/github@a16cfc2336b4e7a1f9ce2f0f9b218eb35c22a222 # v2.6.1
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           ZHIPU_API_KEY: ${{ secrets.ZHIPU_API_KEY }}
